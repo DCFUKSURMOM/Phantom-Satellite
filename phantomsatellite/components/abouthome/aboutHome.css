@@ -7,8 +7,8 @@
 html {
   font: message-box;
   font-size: 100%;
-  background-color: #eee;
-  color: #000;
+  background-color: #000;
+  color: #eee;
   height: 100%;
 }
 
@@ -81,9 +81,9 @@ a {
   padding-bottom: 6px;
   padding-inline-start: 38px; /* room for logo */
   padding-inline-end: 8px;
-  background: rgba(255, 255, 255, 0.9) padding-box;
+  background: rgba(50, 50, 50, 0.9) padding-box;
   border: 1px solid;
-  border-color: rgba(37, 46, 65, 0.15) rgba(37, 46, 65, 0.17) rgba(37, 46, 65, 0.2);
+  border-color: rgba(0, 177, 255, 0.9);
   box-shadow: 0 1px 0 rgba(37, 46, 65, 0.02) inset,
               0 0 2px rgba(37, 46, 65, 0.1) inset,
               0 1px 0 rgba(255, 255, 255, 0.2);
@@ -94,10 +94,11 @@ a {
   border-radius: 0 2.5px 2.5px 0;
 }
 
-#searchText:focus,
+/*We don't need to change the border color depending on whether the text box is focused*/
+/*#searchText:focus,
 #searchText[autofocus] {
-  border-color: rgba(92, 133, 214, 0.6) rgba(78, 114, 188, 0.6) rgba(41, 82, 163, 0.6);
-}
+  border-color: rgba(0, 155, 255, 0.9);
+} */
 
 #searchText::placeholder {
   font-style: italic;
@@ -160,7 +161,7 @@ a {
   background-color: rgba(0, 0, 0, 0.03);
   border-top: 1px solid rgba(0, 0, 0, 0.03);
   box-shadow: 0 1px 2px rgba(0, 0, 0, 0.02) inset,
-              0 -1px 0 rgba(255, 255, 255, 0.25);
+              0 -1px 0 rgba(0, 177, 255, 0.9);
 }
 
 #launcher:not([session]),
