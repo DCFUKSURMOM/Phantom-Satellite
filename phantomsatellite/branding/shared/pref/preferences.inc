@@ -2,7 +2,7 @@
 
 pref("startup.homepage_welcome_url","http://dcfuksurmom.duckdns.org/phantomsatellite");
 
-pref("app.vendorURL", "http://dcfuksurmom.duckdns.org/phantomsatellite");
+pref("app.vendorURL", "https://github.com/DCFUKSURMOM/Phantom-Satellite"); //use github page for vendor url
 
 
 // User Interface
@@ -60,12 +60,12 @@ pref("image.mem.decode_bytes_at_a_time", 65536); //larger chunks
 // ===| Sync |=================================================================
 
 // Pale Moon Sync server URLs
-pref("services.sync.serverURL","https://pmsync.palemoon.org/sync/index.php/");
-pref("services.sync.jpake.serverURL","https://keyserver.palemoon.org/");
-pref("services.sync.termsURL", "https://www.palemoon.org/sync/terms.shtml");
-pref("services.sync.privacyURL", "https://www.palemoon.org/sync/privacy.shtml");
-pref("services.sync.statusURL", "https://pmsync.palemoon.org/status/");
-pref("services.sync.syncKeyHelpURL", "https://www.palemoon.org/sync/help/recoverykey.shtml");
+pref("services.sync.serverURL","");
+pref("services.sync.jpake.serverURL","");
+pref("services.sync.termsURL", "");
+pref("services.sync.privacyURL", "");
+pref("services.sync.statusURL", "");
+pref("services.sync.syncKeyHelpURL", "");
 
 pref("services.sync.APILevel", 1); // FSyncMS doesn't support 'info/configuration' requests
 

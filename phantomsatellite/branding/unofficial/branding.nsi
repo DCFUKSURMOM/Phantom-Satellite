@@ -11,7 +11,7 @@
 !define BrandFullName "Phantom Satellite"
 !define BrandFullNameInternal "Phantom Satellite"
 !define CompanyName           "DCFUKSURMOM"
-!define URLInfoAbout          "http://dcfuksurmom.duckdns.org/phantomsatellite"
+!define URLInfoAbout          "https://github.com/DCFUKSURMOM/Phantom-Satellite"
 !define URLUpdateInfo         " "
 !define HelpLink              " "
 !define URLSystemRequirements " "

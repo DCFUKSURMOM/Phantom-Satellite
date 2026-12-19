@@ -2,7 +2,7 @@
    License, v. 2.0. If a copy of the MPL was not distributed with this
    file, You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-pref("app.vendorURL", "http://dcfuksurmom.duckdns.org/phantomsatellite");
+pref("app.vendorURL", "https://github.com/DCFUKSURMOM/Phantom-Satellite"); //use github page for vendor url
 pref("browser.identity.ssl_domain_display", 1);
 pref("browser.newtab.url","about:newtab");
 pref("extensions.getMoreThemesURL", "https://addons.palemoon.org/themes/");
@@ -28,7 +28,7 @@ pref("services.sync.APILevel", 1);
 
 pref("accessibility.force_disabled", 1);
 pref("devtools.selfxss.count", 5);
-pref("app.releaseNotesURL", "https://github.com/DCFUKSURMOM/Phantom-Satellite/releases/latest");
+pref("app.releaseNotesURL", "https://github.com/DCFUKSURMOM/Phantom-Satellite/releases/latest"); //use github release page for release notes
 pref("app.update.enabled", false);
 pref("app.update.url", "");
 pref("general.useragent.compatMode", 2);
