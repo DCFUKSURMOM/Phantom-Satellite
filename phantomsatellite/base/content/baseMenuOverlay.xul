@@ -42,8 +42,9 @@
           accesskey="&helpMenu.accesskey;">
 #endif
       <menupopup id="menu_HelpPopup" onpopupshowing="buildHelpMenu();">
+<!-- Don't add pale-moon-help to the end of app.support.baseURL -->
         <menuitem id="menu_openHelp"
-                  oncommand="openHelpLink('pale-moon-help')"
+                  oncommand="openHelpLink('')"
                   onclick="checkForMiddleClick(this, event);"
                   label="&productHelp.label;"
                   accesskey="&productHelp.accesskey;"
