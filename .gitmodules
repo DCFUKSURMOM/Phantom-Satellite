@@ -1,3 +1,6 @@
 [submodule "platform"]
 	path = platform
 	url = https://github.com/DCFUKSURMOM/UXP
+[submodule "phantomsatellite/app/profile/extensions/cyanmoon"]
+	path = phantomsatellite/app/profile/extensions/cyanmoon
+	url = https://github.com/DCFUKSURMOM/cyanmoon

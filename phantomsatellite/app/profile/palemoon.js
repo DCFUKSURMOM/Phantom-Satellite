@@ -241,7 +241,7 @@ pref("lightweightThemes.animation.enabled", false);
 pref("keyword.enabled", true);
 
 pref("general.useragent.locale", "@AB_CD@");
-pref("general.skins.selectedSkin", "classic/1.0");
+pref("general.skins.selectedSkin", "cyanmoon");
 
 // Native UA mode by default for unbranded
 pref("general.useragent.compatMode", 0);
